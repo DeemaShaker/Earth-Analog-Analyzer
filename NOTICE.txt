@@ -1,7 +1,6 @@
-
 Earth Analog Analyzer
 
-Copyright 2026 Deema Shaker
+Copyright (c) 2026 Deema Shaker. All Rights Reserved.
 
 This project was created by Deema Shaker
 for the NASA Space Apps Challenge 2026.
@@ -10,4 +9,6 @@ The project uses publicly available NASA datasets
 and scientific references, which are credited
 in the README.md file.
 
-Licensed under the Apache License, Version 2.0.
+Prior explicit written permission from Deema Shaker is required
+for any use, copying, modification, or distribution of this work.
+Any permitted use must clearly and prominently credit Deema Shaker.
