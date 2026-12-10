@@ -225,9 +225,13 @@ All 17 tests passed successfully.
 
 ## License
 
-The original code and documentation of this project are licensed under the Apache License, Version 2.0.
+Copyright (c) 2026 Deema Shaker. All Rights Reserved.
 
-Copyright 2026 Deema Shaker.
+Prior explicit written permission from Deema Shaker is required to use, copy, modify, merge, publish, distribute, sublicense, or sell any part of the original code or documentation of this project. Any permitted use must clearly and prominently credit "Deema Shaker" as the original author.
+
+See the LICENSE file for the full terms.
+
+Third-party datasets and scientific references are not covered by this license. They remain subject to their own terms and are credited in the relevant sections above.
 
 You are free to use, modify, and distribute the original project files under the terms of this license.
 
