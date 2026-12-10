@@ -1,9 +1,6 @@
 # Earth Analog Analyzer
 
-![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![NASA Space Apps 2026](https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white)
-![Release](https://img.shields.io/badge/Release-v1.0.0-2EA44F?style=flat-square)
-![License](https://img.shields.io/badge/License-All_Rights_Reserved-B22222?style=flat-square)
+**`C++17`** | **`NASA Space Apps 2026`** | **`Release v1.0.0`** | **`All Rights Reserved`**
 
 Earth Analog Analyzer is a C++17 program that compares selected locations on Earth with reference regions on Mars and the Moon.
 
